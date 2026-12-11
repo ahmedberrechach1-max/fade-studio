@@ -161,10 +161,10 @@
 
   function showConfirmation(b) {
     const first = b.name.split(' ')[0];
-    $('#confirm-text').textContent = `${first}, ta place est réservée pour ${b.service.toLowerCase()} le ${longDate(b.date)} à ${b.time}. Total à régler au salon : ${MAD(b.price)}.`;
+    $('#confirm-text').textContent = `${first}, réservation simulée pour ${b.service.toLowerCase()} le ${longDate(b.date)} à ${b.time}. Total fictif : ${MAD(b.price)}.`;
     $('#confirm-ref').textContent = b.ref;
 
-    const text = `Bonjour Fade Studio, c'est ${b.name}. Je confirme ma réservation ${b.ref} : ${b.service}, ${longDate(b.date)} à ${b.time}.`;
+    const text = `Bonjour, je viens de tester la démo Fade Studio. Message de test, aucune réservation réelle : ${b.ref} — ${b.service}, ${longDate(b.date)} à ${b.time}.`;
     $('#wa').href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
     $('#ics').onclick = () => downloadICS(b);
 

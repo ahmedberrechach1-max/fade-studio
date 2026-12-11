@@ -62,6 +62,16 @@ h1, h2, h3, .logo { font-family: var(--font-display); font-weight: 400; text-tra
 .band p { margin: 0; }
 .band b { margin-inline-end: .5rem; }
 
+/* demo notice */
+.notice {
+  margin: 0; padding: .7rem clamp(1rem, 4vw, 3rem);
+  background: var(--white); color: var(--black);
+  font-size: .86rem; line-height: 1.4; letter-spacing: .01em;
+}
+.notice b { text-transform: uppercase; letter-spacing: .1em; margin-inline-end: .5rem; }
+.confirm-demo { max-inline-size: 46ch; margin: 1rem auto 0; color: var(--grey); font-size: .95rem; }
+.confirm-note { max-inline-size: 52ch; margin: 1.2rem auto 0; color: var(--grey); font-size: .88rem; }
+
 /* gallery */
 .gallery { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2px; background: var(--line); border-block: 2px solid var(--white); }
 .gallery figure { margin: 0; overflow: hidden; }
