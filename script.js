@@ -1,8 +1,8 @@
 (() => {
   'use strict';
 
-  // Replace with the real number (international format, no + or spaces)
-  const WHATSAPP_NUMBER = '212600000000';
+  // Salon WhatsApp number (international format, no + or spaces)
+  const WHATSAPP_NUMBER = '212694136313';
 
   const SERVICES = [
     { id: 'coupe',   name: 'Coupe homme',        min: 30, price: 50 },

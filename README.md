@@ -2,15 +2,31 @@
 
 Concept project: fictional barber shop with online booking, built for a portfolio.
 
-- Pure HTML, CSS and JavaScript. No server needed.
+Live: https://ahmedberrechach1-max.github.io/fade-studio/
+
+- Pure HTML, CSS and JavaScript. No build step, served from the repository root.
 - Booking flow: service, date, time slot, contact details, confirmation.
 - Closed days (Sunday, Monday) and past hours are blocked. Some slots are shown as taken for the demo.
 - Confirmation screen with a reference code, a calendar file (.ics) and a WhatsApp button.
 - Bookings are only stored in the visitor's browser. A real salon would need a backend or a booking service.
 
-## Before publishing
+## Credits
 
-1. Open `script.js` and change `WHATSAPP_NUMBER` (international format, no `+`).
-2. Edit `SERVICES`, `OPEN_DAYS`, `OPEN_FROM` and `LAST_START` at the top of `script.js` to match the real salon.
+Photographs from Pexels (free to use, no attribution required). Each was cropped to 3:2,
+resized to 1000x667 and shown in black and white to match the design.
 
-Free hosting: drag this folder to Netlify Drop, or push it to GitHub Pages.
+- Interior: "Interior of a barber shop with vintage leather chairs and checkered floor"
+  https://www.pexels.com/photo/interior-of-a-barber-shop-with-vintage-leather-chairs-and-checkered-floor-17665771/
+- Fade cut: "Man getting a haircut"
+  https://www.pexels.com/photo/man-getting-a-haircut-7447133/
+- Beard: "Man getting a beard cut"
+  https://www.pexels.com/photo/man-getting-a-beard-cut-3998417/
+- Tools: "Tools at barbershop"
+  https://www.pexels.com/photo/tools-at-barbershop-7697711/
+
+- The salon, its prices and its opening hours are fictional.
+
+## Editing
+
+- `WHATSAPP_NUMBER`, `SERVICES`, `OPEN_DAYS`, `OPEN_FROM` and `LAST_START` sit at the top of `script.js`.
+- A real deployment would need a backend or booking service; nothing is stored on a server here.
