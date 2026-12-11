@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fade Studio | Concept project</title>
+  <meta name="description" content="Fade Studio, salon de coiffure homme. Concept project : réservation en ligne avec choix du service, de la date et de l'heure.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="bar">
+  <a class="logo" href="#top">FADE<span>/</span>STUDIO</a>
+  <a class="bar-cta" href="#booking">Réserver</a>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <h1><span>Coupe.</span><span>Dégradé.</span><span>Barbe.</span></h1>
+    <div class="hero-side">
+      <p>Salon pour hommes. Sur rendez-vous, sans attente. Choisis ton service, ton jour et ton heure en moins d'une minute.</p>
+      <a class="btn btn-white" href="#booking">Choisir mon créneau</a>
+    </div>
+    <div class="pole" aria-hidden="true"></div>
+  </section>
+
+  <section class="band" aria-label="Infos pratiques">
+    <p><b>Mardi au samedi</b> 10:00 – 20:00</p>
+    <p><b>Dimanche et lundi</b> Fermé</p>
+    <p><b>Annulation</b> gratuite jusqu'à 2 h avant</p>
+  </section>
+
+  <section class="booking" id="booking">
+    <div class="booking-head">
+      <h2>Réserve ta place</h2>
+      <p>Quatre étapes, aucun compte à créer.</p>
+    </div>
+
+    <div class="booking-grid">
+      <form id="form" novalidate>
+        <fieldset class="step">
+          <legend><span class="n">1</span> Le service</legend>
+          <div class="services" id="services"></div>
+        </fieldset>
+
+        <fieldset class="step">
+          <legend><span class="n">2</span> Le jour</legend>
+          <label class="field">
+            <span>Date</span>
+            <input type="date" id="date" name="date" required>
+          </label>
+          <p class="hint" id="date-hint" role="status"></p>
+        </fieldset>
+
+        <fieldset class="step">
+          <legend><span class="n">3</span> L'heure</legend>
+          <div class="slots" id="slots" role="radiogroup" aria-label="Heures disponibles"></div>
+          <p class="hint" id="slots-hint" role="status"></p>
+        </fieldset>
+
+        <fieldset class="step">
+          <legend><span class="n">4</span> Tes infos</legend>
+          <div class="two">
+            <label class="field">
+              <span>Prénom et nom</span>
+              <input type="text" name="name" autocomplete="name" required>
+            </label>
+            <label class="field">
+              <span>Téléphone</span>
+              <input type="tel" name="phone" autocomplete="tel" inputmode="tel" placeholder="06 12 34 56 78" required>
+            </label>
+          </div>
+          <label class="field">
+            <span>Une précision ? (optionnel)</span>
+            <textarea name="note" rows="2" placeholder="Dégradé bas, longueur sur le dessus..."></textarea>
+          </label>
+        </fieldset>
+
+        <p class="error" id="error" role="alert" hidden></p>
+        <button class="btn btn-white" type="submit">Confirmer la réservation</button>
+      </form>
+
+      <aside class="summary" id="summary" aria-live="polite">
+        <h3>Ta réservation</h3>
+        <dl>
+          <div><dt>Service</dt><dd id="s-service">À choisir</dd></div>
+          <div><dt>Durée</dt><dd id="s-duration">–</dd></div>
+          <div><dt>Date</dt><dd id="s-date">À choisir</dd></div>
+          <div><dt>Heure</dt><dd id="s-time">À choisir</dd></div>
+        </dl>
+        <p class="s-total"><span>Total</span><strong id="s-price">–</strong></p>
+        <p class="s-note">Paiement au salon.</p>
+      </aside>
+    </div>
+
+    <!-- Confirmation message, shown after a successful booking -->
+    <div class="confirm" id="confirm" hidden tabindex="-1" role="status">
+      <div class="tick" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <h2>C'est réservé.</h2>
+      <p id="confirm-text"></p>
+      <p class="ref">Référence <b id="confirm-ref"></b></p>
+      <div class="confirm-actions">
+        <button class="btn btn-white" type="button" id="ics">Ajouter à mon calendrier</button>
+        <a class="btn btn-line" id="wa" target="_blank" rel="noopener">Prévenir sur WhatsApp</a>
+        <button class="btn btn-line" type="button" id="again">Nouvelle réservation</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="prices" id="prices">
+    <h2>Tarifs</h2>
+    <ul id="price-list"></ul>
+  </section>
+</main>
+
+<footer class="footer">
+  <p class="logo">FADE<span>/</span>STUDIO</p>
+  <p>Concept project : salon fictif créé pour un portfolio.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
