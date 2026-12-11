@@ -161,7 +161,7 @@
 
   function showConfirmation(b) {
     const first = b.name.split(' ')[0];
-    $('#confirm-text').textContent = `${first}, réservation simulée pour ${b.service.toLowerCase()} le ${longDate(b.date)} à ${b.time}. Total fictif : ${MAD(b.price)}.`;
+    $('#confirm-text').textContent = `${first}, démonstration de réservation : ${b.service.toLowerCase()}, le ${longDate(b.date)} à ${b.time}. Total fictif : ${MAD(b.price)}.`;
     $('#confirm-ref').textContent = b.ref;
 
     const text = `Bonjour, je viens de tester la démo Fade Studio. Message de test, aucune réservation réelle : ${b.ref} — ${b.service}, ${longDate(b.date)} à ${b.time}.`;
